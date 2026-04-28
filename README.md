@@ -136,5 +136,4 @@ blood-pressure-analysis/
 ---
 
 ## Author
-
-Your Name
+Dimalsha Kinkini
